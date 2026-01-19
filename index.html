@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <header>
+        <p>Completa el formulario de registro para unirte</p>
+    </header>
+    <form action="">
+<!-- seccion datos personales -->
+       <section>
+        <svg xmlns="http://www.w3.org/2000/svg" width="74" height="74" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-lock"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" /><path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" /><path d="M8 11v-4a4 4 0 1 1 8 0v4" /></svg>
+        <h2>Datos personales</h2>
+    
+        <label for="nombre">
+            Nombre:
+            <br><input type="text" id="nombre" name="nombre" placeholder="ingresa tu nombre" required>
+        </label> <br><br> 
+               
+        <label for="apellido">
+            apellido:
+            <br><input type="text" id="apellido" name="apellido" placeholder="ingresa tu apellido" required>
+        </label><br><br>
+
+        <label for="email">
+            correo electronico:
+            <br><input type="email" id="email" name="email" placeholder="ingresa tu correo electrónico" required>
+        </label><br><br>
+
+        <label for="password">
+            contraseña:
+            <br><input type="password" id="password" name="password" placeholder="ingresa tu contraseña" required>
+        </label><br><br>
+
+        <label for="edad">
+            edad:
+            <br><input type="number" id="edad" name="edad" placeholder="ingresa tu edad" required>
+        </label><br><br>
+
+        <label for="nacimiento">
+            fecha de nacimiento:
+            <br><input type="date" id="nacimiento" name="nacimiento" required>
+        </label><br><br>
+
+        </section> 
+
+
+
+<!-- seccion preferencias -->
+        <section>
+        <h2>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-bolt"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 2l.018 .001l.016 .001l.083 .005l.011 .002h.011l.038 .009l.052 .008l.016 .006l.011 .001l.029 .011l.052 .014l.019 .009l.015 .004l.028 .014l.04 .017l.021 .012l.022 .01l.023 .015l.031 .017l.034 .024l.018 .011l.013 .012l.024 .017l.038 .034l.022 .017l.008 .01l.014 .012l.036 .041l.026 .027l.006 .009c.12 .147 .196 .322 .218 .513l.001 .012l.002 .041l.004 .064v6h5a1 1 0 0 1 .868 1.497l-.06 .091l-8 11c-.568 .783 -1.808 .38 -1.808 -.588v-6h-5a1 1 0 0 1 -.868 -1.497l.06 -.091l8 -11l.01 -.013l.018 -.024l.033 -.038l.018 -.022l.009 -.008l.013 -.014l.04 -.036l.028 -.026l.008 -.006a1 1 0 0 1 .402 -.199l.011 -.001l.027 -.005l.074 -.013l.011 -.001l.041 -.002z" /></svg>
+            Preferencias
+        </h2>
+
+        <label for=""></label>
+            lenguaje de programacion favorito:
+            <br><input type="radio" name="lenguaje" > html
+            <br><input type="radio" name="lenguaje" > css
+            <br><input type="radio" name="lenguaje" > javascript <br><br>
+          <label for="">¿Que te gusta hacer?</label><br>
+            <br><input type="checkbox" > programar <br>
+            <br><input type="checkbox" > jugar videojuegos <br>
+            <br><input type="checkbox" > diseñar <br>
+        
+        </section>
+        <!-- seccion archivos y mensajes -->
+         <section>
+            <h2>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-briefcase"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 9a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -9" /><path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" /><path d="M12 12l0 .01" /><path d="M3 13a20 20 0 0 0 18 0" /></svg>
+                Informacion adicional
+            </h2>
+            <label>
+                Sube tu foto tamaño carnet: </label><br><br>
+                <input type="file" required> <br><br>
+
+            <label> cuéntanos por qué quieres ser programador:</label><br><br>
+            <textarea rows="4" cols="40"></textarea>
+         </section>
+        
+        <!-- seccion video -->
+        <section>
+            <h2>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-brand-youtube"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 3a5 5 0 0 1 5 5v8a5 5 0 0 1 -5 5h-12a5 5 0 0 1 -5 -5v-8a5 5 0 0 1 5 -5zm-9 6v6a1 1 0 0 0 1.514 .857l5 -3a1 1 0 0 0 0 -1.714l-5 -3a1 1 0 0 0 -1.514 .857z" /></svg>
+                Video de presentación
+            </h2>
+            <label for="video">Sube un video presentándote:</label><br><br>
+            <input type="file" id="video" name="video" accept="video/*" required>
+            <p>en este video cuéntanos quien eres, que te gusta y porque quieres ser programador</p>
+        </section> <br>
+
+        <!-- boton -->
+         <section>
+            <input type="submit" value="Enviar inscripción🦮">
+         </section><br><br>
+    </form>
+
+    <footer>
+        <p>
+           ©️2026 Creado por Emma Lynch - Formulario de Registro. Todos los derechos reservados.
+        </p>
+    </footer>
+    
+</body>
+</html>
